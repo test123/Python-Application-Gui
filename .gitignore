@@ -85,6 +85,8 @@ profile_default/
 ipython_config.py
 
 # pyenv
+#don't add database credentials
+.env
 .python-version
 
 # pipenv
@@ -189,3 +191,13 @@ gradle-app.setting
 
 /.vs/
 node_modules/
+
+# Optional Electron wrapper (see README); keep local only
+/package.json
+/package-lock.json
+/main.js
+
+.env
+/api/migrations/0001_initial.py
+/api/migrations/0002_codesubmission_incident_id_and_more.py
+/api/migrations/0003_codesubmission_report_data.py
